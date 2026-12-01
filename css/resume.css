@@ -1,0 +1,94 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #F9F6FB;
+  font-family: 'Montserrat', sans-serif;
+  color: #392B45;
+  line-height: 1.5;
+}
+
+.resume-wrap { max-width: 850px; margin: 40px auto; padding: 0 20px; }
+
+.back-link { color: #85649A; text-decoration: none; font-weight: 600; }
+.back-link:hover { text-decoration: underline; }
+
+.resume-page {
+  background: #fff;
+  margin-top: 20px;
+  padding: 50px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(57, 43, 69, 0.12);
+}
+
+/* Header */
+.resume-header { border-bottom: 3px solid #C9ADDC; padding-bottom: 20px; margin-bottom: 10px; }
+.resume-header h1 { margin: 0; font-size: 2.2rem; color: #392B45; }
+.resume-header .role { margin: 4px 0 10px; color: #85649A; font-weight: 600; }
+
+.contact { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 0.9rem; }
+.contact a { color: #392B45; text-decoration: none; }
+.contact a:hover { color: #85649A; }
+
+/* Section headings */
+h2 {
+  font-size: 0.95rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #85649A;
+  margin: 28px 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #D5C3E2;
+}
+
+.summary { font-size: 0.95rem; margin: 0; }
+
+/* Entries */
+.entry { margin-bottom: 18px; }
+.entry-top { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 16px; font-weight: 600; }
+.entry-top .date { color: #85649A; font-weight: 400; font-size: 0.9rem; }
+.entry .sub { margin: 0; font-size: 0.92rem; color: #5b4a69; }
+.entry ul { margin: 6px 0 0; padding-left: 20px; font-size: 0.93rem; }
+.entry li { margin-bottom: 3px; }
+
+/* Skills */
+.skill-row { margin-bottom: 8px; font-size: 0.93rem; }
+.skill-row strong { display: inline-block; min-width: 110px; }
+.skill-tags span {
+  display: inline-block;
+  background: #D5C3E2;
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin: 0 6px 6px 0;
+  font-size: 0.85rem;
+}
+
+/* Download button */
+.download-btn {
+  display: inline-block;
+  margin-top: 30px;
+  background: #85649A;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+}
+.download-btn:hover { background: #392B45; }
+
+/* Mobile */
+@media (max-width: 600px) {
+  .resume-page { padding: 25px; }
+  .resume-header h1 { font-size: 1.7rem; }
+}
+
+/* Print */
+@media print {
+  @page { margin: 0.5in; }
+  body { background: #fff; font-size: 11pt; }
+  .resume-wrap { margin: 0; padding: 0; max-width: 100%; }
+  .resume-page { box-shadow: none; padding: 0; margin: 0; border-radius: 0; }
+  .no-print { display: none !important; }
+  .entry, h2 { page-break-inside: avoid; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
